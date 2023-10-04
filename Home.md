@@ -2,5 +2,5 @@
 Hola mundo
 
 ### Para mayor información
-> Escribame aquí
+> [Escribame aquí 2](https://github.com/luisdefrutos/avengers-curso/wiki/Contact)
 
