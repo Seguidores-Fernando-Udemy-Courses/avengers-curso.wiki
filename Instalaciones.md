@@ -1,4 +1,4 @@
-### Instalaciones a seguir
+[Instalaciones a seguir](https://github.com/luisdefrutos/avengers-curso/wiki/Instalaciones)
 
 1. Clonar el repositorio
 2. Instalar las dependencias
